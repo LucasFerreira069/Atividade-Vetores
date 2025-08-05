@@ -1,0 +1,13 @@
+<script>
+    let vetor = new Array(5);
+    let impares = "";
+
+    for(let i = 0; i < 5; i++){
+        let numeros = Number(prompt(`Digite um número inteiro ${i + 1}:`));
+        vetor[i] = numeros;
+        if(numeros % 2 !== 0) {
+            impares += numeros + " ";
+        }
+    }
+    console.log(`Números ímpares armazenados no vetor: ${impares}`);
+</script>

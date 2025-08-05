@@ -1,0 +1,16 @@
+<script>
+    let vetor = new Array(6);
+    let soma = 0;
+
+
+    for(let i = 0; i < 6; i++){
+        vetor[i] = Number(prompt(`Digite um número inteiro ${i + 1}:`));
+    }
+
+    for(let i = 0; i < 6; i++){
+        if(vetor[i] % 2 === 0) {
+            soma += vetor[i];
+        }
+    }
+    alert(`A soma dos números pares armazenados no vetor é: ${soma}`);
+</script>

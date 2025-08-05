@@ -1,0 +1,23 @@
+<script>
+    let vetor = new Array(8);
+
+    for(let i = 0; i < 8; i++){
+        let valor = Number(prompt(`Digite um número ${i + 1}:`));
+        vetor[i] = valor;
+    }
+
+    let indiceNegativo = -1;
+
+    for(let i = 0; i < vetor.length; i++){
+        if(vetor[i] < 0 && indiceNegativo === -1){
+            indiceNegativo = i;
+            
+        }
+    }
+
+    if(indiceNegativo !== -1){
+        console.log(`O primeiro número negativo está no índice: ${indiceNegativo}`);
+    } else {
+        console.log("Não há números negativos no vetor.");
+    }
+</script>

@@ -1,0 +1,35 @@
+<script>
+    let vetor = new Array(6);
+    let pares = new Array(6);     
+    let impares = new Array(6);   
+    let qtdPares = 0;
+    let qtdImpares = 0;
+
+    for (let i = 0; i < 6; i++) {
+        let numero = parseInt(prompt(`Digite o ${i + 1}º número inteiro:`));
+        vetor[i] = numero;
+
+        if (numero % 2 === 0) {
+            pares[qtdPares] = numero;
+            qtdPares++;
+        } else {
+            impares[qtdImpares] = numero;
+            qtdImpares++;
+        }
+    }
+
+    let paresStr = "";
+    for (let i = 0; i < qtdPares; i++) {
+        paresStr += pares[i] + " ";
+    }
+
+    let imparesStr = "";
+    for (let i = 0; i < qtdImpares; i++) {
+        imparesStr += impares[i] + " ";
+    }
+
+    console.log("a) Números pares:", paresStr);
+    console.log("b) Quantidade de números pares:", qtdPares);
+    console.log("c) Números ímpares:", imparesStr);
+    console.log("d) Quantidade de números ímpares:", qtdImpares);
+</script>

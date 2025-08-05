@@ -1,0 +1,19 @@
+<script>
+    let vetor = new Array(7);
+    let impares = "";
+    let soma = 0;
+
+    for(let i = 0; i < 7; i++){
+        let numeros = Number(prompt(`Digite um número inteiro ${i + 1}:`));
+        vetor[i] = numeros;
+        if(numeros % 2 !== 0) {
+            impares += numeros + " ";
+        }
+    }
+    for(let i = 0; i < vetor.length; i += 2) {
+            soma += vetor[i];
+        }
+    
+    
+    console.log(`A soma dos índices ímpares armazenados no vetor é: ${soma}`);
+</script>

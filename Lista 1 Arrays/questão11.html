@@ -1,0 +1,15 @@
+<script>
+    let vetor = new Array(6);
+    let soma = 0;
+
+    for(let i = 0; i < 6; i++){
+
+    let valor = Number(prompt(`Digite um número ${i + 1}:`));
+        vetor[i] = valor;
+        soma += valor
+    }
+
+    let media = soma / vetor.length;
+
+    console.log(`A média é: ${media}`);
+</script>

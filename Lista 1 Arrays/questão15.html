@@ -1,0 +1,23 @@
+<script>
+    let caracteres = new Array(10);
+    caracteres[0] = "A";
+    caracteres[1] = "B";
+    caracteres[2] = "C";
+    caracteres[3] = "D";
+    caracteres[4] = "E";
+    caracteres[5] = "F";
+    caracteres[6] = "G";
+    caracteres[7] = "H";
+    caracteres[8] = "I";
+    caracteres[9] = "J";
+
+     let linha = "";
+    for (let i = 0; i < caracteres.length; i++) {
+        linha += caracteres[i] + " ";
+        if ((i + 1) % 3 === 0 || i === caracteres.length - 1) {
+            console.log(linha.trim());
+            linha = "";
+        }
+    }
+
+</script>

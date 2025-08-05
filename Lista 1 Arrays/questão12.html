@@ -1,0 +1,15 @@
+<script>
+    let vetor = new Array(6);
+    let numeros = [6, 5, 4, 3, 2, 1];
+    let resultado = "";
+
+    for(let i = 0; i < numeros.length; i++){
+        vetor[i] = numeros[i];
+        if(vetor[i] % 3 === 0) {
+            resultado += vetor[i] + " ";
+        }
+
+    }
+    console.log(`Números divisíveis por 3 armazenados no vetor: ${resultado}`);
+
+</script>

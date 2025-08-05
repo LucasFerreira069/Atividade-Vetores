@@ -1,0 +1,49 @@
+<script>
+    let vetor = new Array(7);
+    let multiplos2 = new Array(7);
+    let multiplos3 = new Array(7);
+    let multiplos2e3 = new Array(7);
+
+    let qtd2 = 0;
+    let qtd3 = 0;
+    let qtd2e3 = 0;
+
+    for (let i = 0; i < 7; i++) {
+        let numero = parseInt(prompt(`Digite o ${i + 1}º número inteiro:`));
+        vetor[i] = numero;
+
+        if (numero % 2 === 0) {
+            multiplos2[qtd2] = numero;
+            qtd2++;
+        }
+
+        if (numero % 3 === 0) {
+            multiplos3[qtd3] = numero;
+            qtd3++;
+        }
+
+        if (numero % 2 === 0 && numero % 3 === 0) {
+            multiplos2e3[qtd2e3] = numero;
+            qtd2e3++;
+        }
+    }
+
+    let str2 = "";
+    for (let i = 0; i < qtd2; i++) {
+        str2 += multiplos2[i] + " ";
+    }
+
+    let str3 = "";
+    for (let i = 0; i < qtd3; i++) {
+        str3 += multiplos3[i] + " ";
+    }
+
+    let str2e3 = "";
+    for (let i = 0; i < qtd2e3; i++) {
+        str2e3 += multiplos2e3[i] + " ";
+    }
+
+    console.log("a) Múltiplos de 2:", str2);
+    console.log("b) Múltiplos de 3:", str3);
+    console.log("c) Múltiplos de 2 e 3:", str2e3);
+</script>

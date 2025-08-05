@@ -1,0 +1,19 @@
+<script>
+
+    let vetor = new Array(5);
+    let resultado = "";
+
+    for(let i = 0; i < vetor.length; i++){
+        let valor = Number(prompt(`Digite um número ${i + 1}:`));
+    vetor[i] = valor;
+    }
+
+    vetor.sort(function(a, b) {
+        return a - b;
+    });
+
+    for(let i = 0; i < vetor.length; i++){
+        resultado += vetor[i] + " ";
+    }
+    console.log(`Números armazenados no vetor em ordem crescente: ${resultado}`);
+</script>

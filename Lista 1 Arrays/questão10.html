@@ -1,0 +1,12 @@
+<script>
+    let vetor = new Array(5);
+    let maior = "";
+
+    for(let i = 0; i < 5; i++){
+        let inteiros = Number(prompt(`Digite um número inteiro ${i + 1}:`));
+        vetor[i] = inteiros;
+        maior = Math.max(...vetor)
+    }
+    console.log(`O maior número inteiro armazenado no vetor é: ${maior}`);
+
+</script>
